@@ -4,7 +4,8 @@ An interactive financial and operational dashboard analyzing **Bank Misr** trans
 
 ## Dashboard Preview
 
-![Bank Misr Transaction Dashboard](YOUR-IMAGE-FILENAME.jpg)
+![Bank Misr Transaction Dashboard](bank-misr-transaction-dashboard.png)
+
 
 ## Key KPIs (At a Glance)
 
